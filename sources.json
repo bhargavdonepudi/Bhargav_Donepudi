@@ -1,0 +1,24 @@
+[
+  {"name": "OpenAI", "group": "AI labs", "site": "https://openai.com/news/", "feed": "https://openai.com/news/rss.xml"},
+  {"name": "Google DeepMind", "group": "AI labs", "site": "https://deepmind.google/blog/", "feed": "https://deepmind.google/blog/rss.xml"},
+  {"name": "Google AI", "group": "AI labs", "site": "https://blog.google/technology/ai/", "feed": "https://blog.google/technology/ai/rss/"},
+  {"name": "Meta Engineering", "group": "AI labs", "site": "https://engineering.fb.com/category/ml-applications/", "feed": "https://engineering.fb.com/category/ml-applications/feed/"},
+  {"name": "NVIDIA", "group": "AI labs", "site": "https://blogs.nvidia.com/", "feed": "https://blogs.nvidia.com/feed/", "ai_only": true},
+  {"name": "Hugging Face", "group": "AI labs", "site": "https://huggingface.co/blog", "feed": "https://huggingface.co/blog/feed.xml"},
+  {"name": "AWS Machine Learning", "group": "AI labs", "site": "https://aws.amazon.com/blogs/machine-learning/", "feed": "https://aws.amazon.com/blogs/machine-learning/feed/"},
+
+  {"name": "Google Research", "group": "Research", "site": "https://research.google/blog/", "feed": "https://research.google/blog/rss/"},
+  {"name": "Microsoft Research", "group": "Research", "site": "https://www.microsoft.com/en-us/research/blog/", "feed": "https://www.microsoft.com/en-us/research/feed/", "ai_only": true},
+  {"name": "Apple Machine Learning", "group": "Research", "site": "https://machinelearning.apple.com/", "feed": "https://machinelearning.apple.com/rss.xml"},
+  {"name": "MIT News", "group": "Research", "site": "https://news.mit.edu/topic/artificial-intelligence2", "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"},
+  {"name": "Berkeley AI Research", "group": "Research", "site": "https://bair.berkeley.edu/blog/", "feed": "https://bair.berkeley.edu/blog/feed.xml"},
+
+  {"name": "NIST", "group": "Government", "site": "https://www.nist.gov/artificial-intelligence", "feed": "https://www.nist.gov/news-events/news/rss.xml", "ai_only": true},
+  {"name": "UK Science and Technology Dept", "group": "Government", "site": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology", "feed": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom", "ai_only": true},
+  {"name": "European Commission Digital", "group": "Government", "site": "https://digital-strategy.ec.europa.eu/en/news", "feed": "https://digital-strategy.ec.europa.eu/en/rss.xml", "ai_only": true},
+
+  {"name": "MIT Technology Review", "group": "Press", "site": "https://www.technologyreview.com/topic/artificial-intelligence/", "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
+  {"name": "Ars Technica", "group": "Press", "site": "https://arstechnica.com/ai/", "feed": "https://arstechnica.com/ai/feed/"},
+  {"name": "The Guardian", "group": "Press", "site": "https://www.theguardian.com/technology/artificialintelligenceai", "feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss"},
+  {"name": "BBC Technology", "group": "Press", "site": "https://www.bbc.com/innovation", "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml", "ai_only": true}
+]
