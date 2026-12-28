@@ -1,38 +1,73 @@
 [
  {
-  "title": "The year the big tech backlash got real",
-  "link": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-  "date": "2026-12-26T16:00:26+00:00",
-  "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note.",
+  "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+  "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+  "date": "2026-12-28T16:30:45+00:00",
+  "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
+  "source": "AWS Machine Learning"
+ },
+ {
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "date": "2026-12-28T16:00:00+00:00",
+  "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+  "source": "Google AI"
+ },
+ {
+  "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+  "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+  "date": "2026-12-28T14:35:19+00:00",
+  "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to…",
   "source": "The Guardian"
  },
  {
-  "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-  "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-  "date": "2026-12-26T13:00:23+00:00",
-  "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed.",
+  "title": "Black Box: The Chatbots | Spirals | Episode 1",
+  "link": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
+  "date": "2026-12-28T14:00:23+00:00",
+  "summary": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm.",
   "source": "The Guardian"
  },
  {
-  "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-  "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-  "date": "2026-12-26T11:00:22+00:00",
-  "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence.",
+  "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+  "date": "2026-12-28T14:00:23+00:00",
+  "summary": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s.",
   "source": "The Guardian"
  },
  {
-  "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-  "link": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
-  "date": "2026-12-26T11:00:20+00:00",
-  "summary": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027 I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting.",
+  "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+  "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+  "date": "2026-12-28T13:41:11+00:00",
+  "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…",
   "source": "The Guardian"
  },
  {
-  "title": "Western public opinion towards AI defined by distrust, survey finds",
-  "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-  "date": "2026-12-26T08:08:11+00:00",
-  "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in…",
+  "title": "2026 was the year that AI changed security forever",
+  "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "date": "2026-12-28T13:00:38+00:00",
+  "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+  "source": "Ars Technica"
+ },
+ {
+  "title": "Bakers bemoan impossible cake designs inspired by AI",
+  "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+  "date": "2026-12-28T12:00:19+00:00",
+  "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era.",
   "source": "The Guardian"
+ },
+ {
+  "title": "Indian courts have more than 50 million pending cases - can AI help?",
+  "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-28T00:20:31+00:00",
+  "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+  "source": "BBC Technology"
+ },
+ {
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "date": "2026-12-27T14:50:31+00:00",
+  "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+  "source": "Google DeepMind"
  },
  {
   "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -121,7 +156,7 @@
  {
   "title": "Transforming raw NMR spectra into precise molecular structures",
   "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-  "date": "2026-12-23T15:21:10+00:00",
+  "date": "2026-12-23T15:21:00+00:00",
   "summary": "General Science",
   "source": "Google Research"
  },
@@ -152,13 +187,6 @@
   "date": "2026-12-23T00:00:00+00:00",
   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
   "source": "OpenAI"
- },
- {
-  "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-  "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-  "date": "2026-12-22T23:26:22+00:00",
-  "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
-  "source": "AWS Machine Learning"
  },
  {
   "title": "Tech Life",
@@ -245,13 +273,6 @@
   "source": "BBC Technology"
  },
  {
-  "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-  "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-  "date": "2026-12-21T21:44:38+00:00",
-  "summary": "Developers are turning free data export into shareable cards.",
-  "source": "Ars Technica"
- },
- {
   "title": "Hardening Neural Networks for Space",
   "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
   "date": "2026-12-21T21:30:00+00:00",
@@ -264,13 +285,6 @@
   "date": "2026-12-21T20:54:00+00:00",
   "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused.",
   "source": "Berkeley AI Research"
- },
- {
-  "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-  "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-21T20:46:23+00:00",
-  "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-  "source": "BBC Technology"
  },
  {
   "title": "Why biologists sense an AI reckoning ahead",
@@ -292,12 +306,5 @@
   "date": "2026-12-21T17:08:49+00:00",
   "summary": "A Blog post by NVIDIA on Hugging Face",
   "source": "Hugging Face"
- },
- {
-  "title": "70 of our most helpful tips and prompts of 2026",
-  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-  "date": "2026-12-21T16:00:00+00:00",
-  "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-  "source": "Google AI"
  }
 ]
