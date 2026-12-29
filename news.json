@@ -1,5 +1,54 @@
 [
  {
+  "title": "Black Box: The Chatbots | 14 Days | Episode 2",
+  "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+  "date": "2026-12-29T14:00:53+00:00",
+  "summary": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year, he got a prompt on his phone that his wife, Rachel, believes changed their lives forever.",
+  "source": "The Guardian"
+ },
+ {
+  "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+  "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+  "date": "2026-12-29T13:00:54+00:00",
+  "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday.",
+  "source": "The Guardian"
+ },
+ {
+  "title": "‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter",
+  "link": "https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast",
+  "date": "2026-12-29T11:00:50+00:00",
+  "summary": "In 2026, ‘probability’ was everywhere. We didn’t need to watch the Golden Globes to see the winners, because we could just tune into a prediction market’s real-time betting.",
+  "source": "The Guardian"
+ },
+ {
+  "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+  "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+  "date": "2026-12-29T10:09:46+00:00",
+  "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment…",
+  "source": "The Guardian"
+ },
+ {
+  "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+  "link": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
+  "date": "2026-12-29T03:00:37+00:00",
+  "summary": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever.",
+  "source": "The Guardian"
+ },
+ {
+  "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+  "date": "2026-12-28T18:05:17+00:00",
+  "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
+  "source": "AWS Machine Learning"
+ },
+ {
+  "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "date": "2026-12-28T17:08:11+00:00",
+  "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on…",
+  "source": "AWS Machine Learning"
+ },
+ {
   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
   "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
   "date": "2026-12-28T16:30:45+00:00",
@@ -14,46 +63,11 @@
   "source": "Google AI"
  },
  {
-  "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-  "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-  "date": "2026-12-28T14:35:19+00:00",
-  "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to…",
-  "source": "The Guardian"
- },
- {
-  "title": "Black Box: The Chatbots | Spirals | Episode 1",
-  "link": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-  "date": "2026-12-28T14:00:23+00:00",
-  "summary": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm.",
-  "source": "The Guardian"
- },
- {
-  "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
-  "link": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
-  "date": "2026-12-28T14:00:23+00:00",
-  "summary": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s.",
-  "source": "The Guardian"
- },
- {
-  "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-  "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-  "date": "2026-12-28T13:41:11+00:00",
-  "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…",
-  "source": "The Guardian"
- },
- {
   "title": "2026 was the year that AI changed security forever",
   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
   "date": "2026-12-28T13:00:38+00:00",
   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
   "source": "Ars Technica"
- },
- {
-  "title": "Bakers bemoan impossible cake designs inspired by AI",
-  "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-  "date": "2026-12-28T12:00:19+00:00",
-  "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era.",
-  "source": "The Guardian"
  },
  {
   "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -105,13 +119,6 @@
   "source": "AWS Machine Learning"
  },
  {
-  "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-  "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-  "date": "2026-12-23T21:52:19+00:00",
-  "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single…",
-  "source": "AWS Machine Learning"
- },
- {
   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
   "date": "2026-12-23T18:30:32+00:00",
@@ -138,13 +145,6 @@
   "date": "2026-12-23T17:00:00+00:00",
   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
   "source": "MIT Technology Review"
- },
- {
-  "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-  "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-  "date": "2026-12-23T16:21:50+00:00",
-  "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat.",
-  "source": "AWS Machine Learning"
  },
  {
   "title": "US AI regulations, from principles to (a lack of) actions",
@@ -222,89 +222,5 @@
   "date": "2026-12-22T15:57:40+00:00",
   "summary": "Machine Intelligence",
   "source": "Google Research"
- },
- {
-  "title": "Bringing real-time security oversight to AI agents",
-  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-  "date": "2026-12-22T14:02:46+00:00",
-  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-  "source": "Google DeepMind"
- },
- {
-  "title": "An update on OpenAI’s approach to safety cases",
-  "link": "https://openai.com/index/openai-safety-cases-update",
-  "date": "2026-12-22T12:00:00+00:00",
-  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-  "source": "OpenAI"
- },
- {
-  "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-  "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-  "date": "2026-12-22T10:00:00+00:00",
-  "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
-  "source": "MIT News"
- },
- {
-  "title": "AI in science: 5 existential questions, answered",
-  "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-  "date": "2026-12-22T10:00:00+00:00",
-  "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
-  "source": "MIT Technology Review"
- },
- {
-  "title": "Opening an OpenAI Office in Canada",
-  "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-  "date": "2026-12-22T00:00:00+00:00",
-  "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-  "source": "OpenAI"
- },
- {
-  "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-  "link": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
-  "date": "2026-12-22T00:00:00+00:00",
-  "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction.",
-  "source": "Apple Machine Learning"
- },
- {
-  "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-  "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-21T22:46:57+00:00",
-  "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-  "source": "BBC Technology"
- },
- {
-  "title": "Hardening Neural Networks for Space",
-  "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-  "date": "2026-12-21T21:30:00+00:00",
-  "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle…",
-  "source": "Berkeley AI Research"
- },
- {
-  "title": "Learning Continually from Inference Compute",
-  "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-  "date": "2026-12-21T20:54:00+00:00",
-  "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused.",
-  "source": "Berkeley AI Research"
- },
- {
-  "title": "Why biologists sense an AI reckoning ahead",
-  "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-  "date": "2026-12-21T19:26:41+00:00",
-  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-  "source": "MIT Technology Review"
- },
- {
-  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-  "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-  "date": "2026-12-21T18:12:39+00:00",
-  "summary": "A Blog post by Liquid AI on Hugging Face",
-  "source": "Hugging Face"
- },
- {
-  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-  "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-  "date": "2026-12-21T17:08:49+00:00",
-  "summary": "A Blog post by NVIDIA on Hugging Face",
-  "source": "Hugging Face"
  }
 ]
