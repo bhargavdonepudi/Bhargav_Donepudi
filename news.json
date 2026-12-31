@@ -1,31 +1,73 @@
 [
  {
-  "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-  "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-  "date": "2026-12-30T14:00:25+00:00",
-  "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes…",
+  "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+  "link": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+  "date": "2026-12-31T14:00:53+00:00",
+  "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice.",
   "source": "The Guardian"
  },
  {
-  "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
-  "link": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
-  "date": "2026-12-30T14:00:23+00:00",
-  "summary": "Why are AI chatbots pulling so many people down a rabbit hole? Our answer starts with the world’s first-ever chatbot, the strange effect it had on people and the ‘time bomb’ that exploded when ChatGPT was released four years ago.",
+  "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+  "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+  "date": "2026-12-31T12:00:50+00:00",
+  "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region.",
   "source": "The Guardian"
  },
  {
-  "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-  "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-  "date": "2026-12-30T12:00:20+00:00",
-  "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do.",
+  "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+  "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+  "date": "2026-12-31T12:00:49+00:00",
+  "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
   "source": "The Guardian"
  },
  {
-  "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-  "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-  "date": "2026-12-30T11:46:55+00:00",
-  "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but…",
+  "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+  "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+  "date": "2026-12-31T06:00:42+00:00",
+  "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI.",
   "source": "The Guardian"
+ },
+ {
+  "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+  "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+  "date": "2026-12-31T05:00:44+00:00",
+  "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power.",
+  "source": "The Guardian"
+ },
+ {
+  "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+  "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+  "date": "2026-12-30T23:30:18+00:00",
+  "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked…",
+  "source": "AWS Machine Learning"
+ },
+ {
+  "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+  "date": "2026-12-30T19:26:23+00:00",
+  "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore.",
+  "source": "AWS Machine Learning"
+ },
+ {
+  "title": "Dropbox transforms product launch process with AWS Quick",
+  "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+  "date": "2026-12-30T16:32:47+00:00",
+  "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI…",
+  "source": "AWS Machine Learning"
+ },
+ {
+  "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+  "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+  "date": "2026-12-30T16:30:52+00:00",
+  "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon.",
+  "source": "AWS Machine Learning"
+ },
+ {
+  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-30T15:32:19+00:00",
+  "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "source": "BBC Technology"
  },
  {
   "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -35,24 +77,10 @@
   "source": "BBC Technology"
  },
  {
-  "title": "AI agents could be tasked with running disinformation drives, experts warn",
-  "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
-  "date": "2026-12-30T08:00:16+00:00",
-  "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running…",
-  "source": "The Guardian"
- },
- {
   "title": "Reuse Layer: What compounds when AI engineers leave the room",
   "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
   "date": "2026-12-29T16:52:04+00:00",
   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them.",
-  "source": "AWS Machine Learning"
- },
- {
-  "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-  "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-  "date": "2026-12-29T16:50:05+00:00",
-  "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway…",
   "source": "AWS Machine Learning"
  },
  {
@@ -68,27 +96,6 @@
   "date": "2026-12-29T15:00:00+00:00",
   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
   "source": "Google AI"
- },
- {
-  "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-  "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-  "date": "2026-12-28T18:05:17+00:00",
-  "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore.",
-  "source": "AWS Machine Learning"
- },
- {
-  "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-  "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-  "date": "2026-12-28T17:08:11+00:00",
-  "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on…",
-  "source": "AWS Machine Learning"
- },
- {
-  "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-  "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-  "date": "2026-12-28T16:30:45+00:00",
-  "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
-  "source": "AWS Machine Learning"
  },
  {
   "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -130,62 +137,6 @@
   "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
   "date": "2026-12-24T16:40:00+00:00",
   "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-  "source": "MIT News"
- },
- {
-  "title": "AI is giving people an extreme case of future shock",
-  "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-  "date": "2026-12-24T10:00:00+00:00",
-  "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
-  "source": "MIT Technology Review"
- },
- {
-  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-  "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-  "date": "2026-12-23T18:30:32+00:00",
-  "summary": "Without good prompts, AI writes too many words too quickly.",
-  "source": "Ars Technica"
- },
- {
-  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-  "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-  "date": "2026-12-23T17:22:03+00:00",
-  "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-  "source": "Ars Technica"
- },
- {
-  "title": "See the data behind our investigation of deaths at the border",
-  "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-  "date": "2026-12-23T17:00:00+00:00",
-  "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data.",
-  "source": "MIT Technology Review"
- },
- {
-  "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-  "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-  "date": "2026-12-23T17:00:00+00:00",
-  "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
-  "source": "MIT Technology Review"
- },
- {
-  "title": "US AI regulations, from principles to (a lack of) actions",
-  "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-  "date": "2026-12-23T16:01:07+00:00",
-  "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-  "source": "Ars Technica"
- },
- {
-  "title": "Transforming raw NMR spectra into precise molecular structures",
-  "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-  "date": "2026-12-23T15:21:00+00:00",
-  "summary": "General Science",
-  "source": "Google Research"
- },
- {
-  "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-  "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-  "date": "2026-12-23T14:40:00+00:00",
-  "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
   "source": "MIT News"
  }
 ]
