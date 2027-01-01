@@ -1,38 +1,59 @@
 [
  {
-  "title": "Black Box: The Chatbots | Life Raft | Episode 4",
-  "link": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
-  "date": "2026-12-31T14:00:53+00:00",
-  "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice.",
+  "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+  "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+  "date": "2027-01-01T15:00:23+00:00",
+  "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding…",
   "source": "The Guardian"
  },
  {
-  "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-  "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-  "date": "2026-12-31T12:00:50+00:00",
-  "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region.",
+  "title": "Inside the lobbying war over the US AI laws",
+  "link": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+  "date": "2027-01-01T15:00:22+00:00",
+  "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom.",
   "source": "The Guardian"
  },
  {
-  "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-  "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-  "date": "2026-12-31T12:00:49+00:00",
-  "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
+  "title": "Martin Rowson on new year 2027 – cartoon",
+  "link": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+  "date": "2027-01-01T14:18:39+00:00",
+  "summary": "Revellers around the world welcomed in the new year – but how will last year’s geopolitical shocks and domestic crises develop over the next 12 months?",
   "source": "The Guardian"
  },
  {
-  "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-  "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-  "date": "2026-12-31T06:00:42+00:00",
-  "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI.",
+  "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+  "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+  "date": "2027-01-01T14:11:33+00:00",
+  "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause…",
   "source": "The Guardian"
  },
  {
-  "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-  "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-  "date": "2026-12-31T05:00:44+00:00",
-  "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power.",
+  "title": "Black Box: The Chatbots | The Line | Episode 5",
+  "link": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+  "date": "2027-01-01T14:00:22+00:00",
+  "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line?",
   "source": "The Guardian"
+ },
+ {
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "date": "2027-01-01T12:00:59+00:00",
+  "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+  "source": "Ars Technica"
+ },
+ {
+  "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+  "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+  "date": "2026-12-31T17:56:15+00:00",
+  "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+  "source": "AWS Machine Learning"
+ },
+ {
+  "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+  "link": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+  "date": "2026-12-31T16:00:00+00:00",
+  "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+  "source": "MIT News"
  },
  {
   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
@@ -77,11 +98,11 @@
   "source": "BBC Technology"
  },
  {
-  "title": "Reuse Layer: What compounds when AI engineers leave the room",
-  "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-  "date": "2026-12-29T16:52:04+00:00",
-  "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them.",
-  "source": "AWS Machine Learning"
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "link": "https://huggingface.co/blog/agentic-resource-discovery",
+  "date": "2026-12-30T00:00:00+00:00",
+  "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+  "source": "Hugging Face"
  },
  {
   "title": "60 of our biggest announcements in 2026",
@@ -131,12 +152,5 @@
   "date": "2026-12-26T00:15:05+00:00",
   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
   "source": "BBC Technology"
- },
- {
-  "title": "MIT at COP31: Progress beyond the negotiating table",
-  "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-  "date": "2026-12-24T16:40:00+00:00",
-  "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-  "source": "MIT News"
  }
 ]
